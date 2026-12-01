@@ -1,0 +1,83 @@
+/*
+  PROYECTOS — editá este archivo para agregar o cambiar proyectos.
+  - slug: nombre corto para la URL (sin espacios ni acentos)
+  - cover: imagen de portada (assets/img/...). Si queda vacío se muestra un placeholder.
+  - images: lista de imágenes de la página del proyecto, en orden.
+  Los textos marcados [COMPLETAR] son provisorios.
+*/
+window.PROJECTS = [
+  {
+    slug: "mobiliario-aluminio",
+    title: "Línea de mobiliario en aluminio",
+    year: "2025",
+    client: "MetPino SRL",
+    materials: "Aluminio",
+    role: "Diseño, desarrollo técnico y renders",
+    description: "Línea de mobiliario fabricada íntegramente en aluminio, pensada para durar, ser liviana y resistir la corrosión. Desarrollo de planos constructivos, resolución de encuentros estructurales y optimización de corte y ensamblado para producción en serie. [COMPLETAR]",
+    cover: "",
+    images: ["", "", ""]
+  },
+  {
+    slug: "visualizacion-3d",
+    title: "Visualización 3D",
+    year: "2025",
+    client: "MetPino SRL",
+    materials: "Fusion 360 / KeyShot",
+    role: "Modelado y render",
+    description: "Modelado 3D y renderizado de productos y entornos para presentación a clientes. [COMPLETAR]",
+    cover: "",
+    images: ["", "", ""]
+  },
+  {
+    slug: "mobiliario-a-medida",
+    title: "Mobiliario a medida",
+    year: "2024",
+    client: "Kyla Fábrica de Muebles",
+    materials: "Madera maciza, placas, herrajes",
+    role: "Diseño y ejecución",
+    description: "Proyectos de mobiliario de alta gama: relevamiento, despiece técnico, selección de materiales y fabricación con técnicas de ebanistería. [COMPLETAR]",
+    cover: "",
+    images: ["", "", ""]
+  },
+  {
+    slug: "gringo",
+    title: "Proyecto Gringo",
+    year: "2023",
+    client: "Gringo SRL",
+    materials: "[COMPLETAR]",
+    role: "Diseño industrial",
+    description: "[COMPLETAR] Descripción del proyecto, el problema que resolvía y el resultado.",
+    cover: "",
+    images: ["", ""]
+  },
+  {
+    slug: "impresion-3d",
+    title: "Objetos impresos en 3D",
+    year: "2017 — hoy",
+    client: "Munin & Hugin",
+    materials: "Impresión 3D",
+    role: "Diseño y fabricación",
+    description: "[COMPLETAR] Objetos diseñados y fabricados con impresión 3D en el estudio propio.",
+    cover: "",
+    images: ["", ""]
+  },
+  {
+    slug: "proyecto-academico",
+    title: "Proyecto académico",
+    year: "[AÑO]",
+    client: "FADU — UBA",
+    materials: "[COMPLETAR]",
+    role: "Diseño industrial",
+    description: "[COMPLETAR] Proyecto de la carrera de Diseño Industrial.",
+    cover: "",
+    images: ["", ""]
+  }
+];
+
+window.CONTACT = {
+  name: "Joaquín Francisco Santurio",
+  email: "Joaquinfsanturio@gmail.com",
+  linkedin: "https://www.linkedin.com/in/joaquin-santurio-01ba2a137/",
+  instagram: "https://instagram.com/JoacoSanturio",
+  behance: "https://www.behance.net/joaquinfsabe4f"
+};
