@@ -3,9 +3,30 @@
   - slug: nombre corto para la URL (sin espacios ni acentos)
   - cover: imagen de portada (assets/img/...). Si queda vacío se muestra un placeholder.
   - images: lista de imágenes de la página del proyecto, en orden.
+    También acepta { text: "Título" } para un subtítulo y { pair: ["a.jpg","b.jpg"] } para dos fotos lado a lado.
   Los textos marcados [COMPLETAR] son provisorios.
 */
 window.PROJECTS = [
+  {
+    slug: "escalera-madera-y-hierro",
+    title: "Escalera Madera y Hierro",
+    year: "2026",
+    client: "",
+    materials: "Hierro con pintura negra, madera",
+    role: "Diseño, documentación técnica y renders",
+    description: "Escalera caracol de dos tramos (3214 mm y 3666 mm de altura), con columna central de Ø400 mm y un diámetro total de 2650 mm. La estructura es de hierro negro; los peldaños son de madera, con iluminación LED integrada. Del modelo 3D y los renders se pasó al plano de medidas generales para fabricación, y de ahí a la obra.",
+    cover: "assets/img/escalera/render-1.jpg",
+    images: [
+      "assets/img/escalera/render-1.jpg",
+      "assets/img/escalera/render-4.jpg",
+      "assets/img/escalera/render-2.jpg",
+      "assets/img/escalera/render-3.jpg",
+      "assets/img/escalera/render-5.jpg",
+      "assets/img/escalera/plano.jpg",
+      { text: "Del render a la obra" },
+      { pair: ["assets/img/escalera/obra-1.jpg", "assets/img/escalera/obra-2.jpg"] }
+    ]
+  },
   {
     slug: "mobiliario-aluminio",
     title: "Línea de mobiliario en aluminio",

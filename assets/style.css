@@ -72,3 +72,7 @@ img{display:block;width:100%;height:auto}
   .grid{grid-template-columns:1fr}
   .cv-row{grid-template-columns:1fr;gap:0}
 }
+
+.g-title{font-size:16px;font-weight:400;letter-spacing:1px;color:var(--ink-2);margin-top:30px;padding-top:14px;border-top:1px solid var(--line)}
+.g-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--gut)}
+@media (max-width:720px){.g-pair{grid-template-columns:1fr}}

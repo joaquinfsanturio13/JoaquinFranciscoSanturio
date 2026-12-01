@@ -48,7 +48,10 @@
       .filter(Boolean).map(esc).join(" / ");
     art.innerHTML =
       '<h1>'+esc(p.title)+'</h1><p class="meta">'+meta+'</p><p class="desc">'+esc(p.description)+'</p>'+
-      '<div class="gallery">'+(p.images||[]).map(function(s,k){return '<figure>'+img(s, p.title+" — imagen "+(k+1), "Imagen "+(k+1))+'</figure>';}).join("")+'</div>'+
+      '<div class="gallery">'+(p.images||[]).map(function(s,k){
+        if (s && s.text) return '<h2 class="g-title">'+esc(s.text)+'</h2>';
+        if (s && s.pair) return '<div class="g-pair">'+s.pair.map(function(x,j){return '<figure>'+img(x, p.title+" — imagen "+(k+1)+"."+(j+1))+'</figure>';}).join("")+'</div>';
+        return '<figure>'+img(s, p.title+" — imagen "+(k+1), "Imagen "+(k+1))+'</figure>';}).join("")+'</div>'+
       '<nav class="pager"><a href="proyecto.html?p='+esc(prev.slug)+'">← '+esc(prev.title)+'</a><a href="proyecto.html?p='+esc(next.slug)+'">'+esc(next.title)+' →</a></nav>';
   }
 })();
