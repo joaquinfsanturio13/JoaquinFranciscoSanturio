@@ -28,6 +28,28 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "carpinteria",
+    title: "Carpintería",
+    year: "2024 — 2025",
+    client: "Carpintería Kyla, para hogares particulares",
+    materials: "Madera maciza, enchapado",
+    role: "Diseño y ejecución",
+    description: "Muebles que nacen de una casa en particular y de la vida que pasa adentro. Son trabajos a medida realizados para Carpintería Kyla, cada uno pensado para un espacio, una familia y una rutina concretos. Algunos en enchapado, otros en madera maciza: la veta a la vista y el oficio en cada encuentro. La cuna está pensada para crecer junto a quien la usa: suma un cambiador y una baranda desmontable que, cuando llega el momento, la convierte en cama.",
+    cover: "assets/img/carpinteria/cuna-1.jpg",
+    images: [
+      { text: "Cuna convertible" },
+      "assets/img/carpinteria/cuna-1.jpg",
+      "assets/img/carpinteria/cuna-2.jpg",
+      "assets/img/carpinteria/cuna-3.jpg",
+      { text: "Biblioteca" },
+      "assets/img/carpinteria/biblioteca-1.jpg",
+      "assets/img/carpinteria/biblioteca-2.jpg",
+      { text: "Escritorio y mueble aéreo" },
+      "assets/img/carpinteria/escritorio-1.jpg",
+      { pair: ["assets/img/carpinteria/escritorio-2.jpg", "assets/img/carpinteria/escritorio-3.jpg"] }
+    ]
+  },
+  {
     slug: "mobiliario-aluminio",
     title: "Línea de mobiliario en aluminio",
     year: "2025",
@@ -46,17 +68,6 @@ window.PROJECTS = [
     materials: "Fusion 360 / KeyShot",
     role: "Modelado y render",
     description: "Modelado 3D y renderizado de productos y entornos para presentación a clientes. [COMPLETAR]",
-    cover: "",
-    images: ["", "", ""]
-  },
-  {
-    slug: "mobiliario-a-medida",
-    title: "Mobiliario a medida",
-    year: "2024",
-    client: "Kyla Fábrica de Muebles",
-    materials: "Madera maciza, placas, herrajes",
-    role: "Diseño y ejecución",
-    description: "Proyectos de mobiliario de alta gama: relevamiento, despiece técnico, selección de materiales y fabricación con técnicas de ebanistería. [COMPLETAR]",
     cover: "",
     images: ["", "", ""]
   },
