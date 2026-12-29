@@ -52,7 +52,7 @@ window.PROJECTS = [
   {
     slug: "carteleria-bar-bajo",
     title: "Cartelería Bar BAJO",
-    year: "",
+    year: "2026",
     client: "Bar BAJO",
     materials: "Impresión 3D",
     role: "Diseño, impresión 3D y colocación",
