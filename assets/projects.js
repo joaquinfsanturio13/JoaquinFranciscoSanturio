@@ -57,7 +57,7 @@ window.PROJECTS = [
     materials: "Impresión 3D",
     role: "Diseño, impresión 3D y colocación",
     description: "Cartelería para la fachada del Bar BAJO, resuelta de principio a fin: diseño, impresión 3D y colocación en el local. Cuatro letras con volumen, de aire art déco, se despegan de un fondo verde profundo enmarcado en color crema. De noche, la luz que las baña desde arriba proyecta su sombra sobre el panel y el nombre gana presencia desde la vereda. El trabajo recorre todo el camino, del modelo digital al cartel puesto en la calle.",
-    cover: "assets/img/bajo/portada.jpg",
+    cover: "assets/img/bajo/portada-render.jpg",
     images: [
       "assets/img/bajo/render-1.jpg",
       "assets/img/bajo/render-2.jpg",
